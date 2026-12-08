@@ -1,0 +1,8 @@
+@charset "UTF-8";
+/* density.css — плотность «normal». Генерируется build.py из theme.density. */
+:root {
+  --section: clamp(72px, 10vw, 160px);
+  --gutter: clamp(20px, 5vw, 64px);
+  --card-pad: clamp(24px, 3vw, 34px);
+  --gap: 18px;
+}
